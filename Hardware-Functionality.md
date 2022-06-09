@@ -10,6 +10,8 @@
 * DC Jack: Tip Negative, Sleeve Positive.
 * USB Jack (Internal): Available internally to access the Adafruit QTPY platform.
 
+***
+
 ![Hardware - Pedal Brainz 3rd Eye](https://pedalbrainz.com/images/3rdEye/PedalBrainz_Card_3rdEye_Back_01.jpg)
 
 ## Pedal Brainz - 3rd Eye
@@ -18,6 +20,8 @@
 * Range Switch (Full/ Less/ Least): Adjusts the Maximum range of the Scale Knob.
 * Tip Direction: Swaps the direction of expression between Tip-Ring and Ring-Tip for greater compatability across effects.
 * TRS 1/4" Jack: Requires TRS (Tip, Ring, Sleeve) between Pedal Brain and effect.
+
+***
 
 ![Hardware - Pedal Brainz No-brainer](https://pedalbrainz.com/images/NoBrainer/PedalBrainz_Card_NoBrainer_Back_01.jpg)
 
